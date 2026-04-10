@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,100:4f46e5&height=200&section=header&text=Eons%20Agent&fontSize=52&fontColor=f9fafb&fontAlignY=38&desc=Multi-Epoch%20Momentum%20%26%20Regime%20Detection%20Engine&descAlignY=58&descSize=17" width="100%"/>
 
+### `$EONS : 39h3xPPVAj9sSJYQY9fPBfC613kcjG1ESLm7uL6vpump`
+
 [![Tests](https://github.com/eons-dev/EonsAgent/actions/workflows/test.yml/badge.svg)](https://github.com/eons-dev/EonsAgent/actions)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-4f46e5?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178c6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
